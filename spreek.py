@@ -40,26 +40,31 @@ SSML_TEKST = """
 """
 # endregion
 #region Aanwijzingen voor het schrijven van tekst die natuurlijk klinkt bij edge_tts
-    # 1. Pauzes sturen met leestekens en witregels
-    # Korte pauze: Gebruik een komma (,) of een gedachtenstreepje met spaties (-).
+SCHRIJFTIPS = """
+1. Pauzes sturen met leestekens en witregels
 
-    # Middellange pauze: Gebruik een punt (.), puntkomma (;) of dubbele punt (:).
+Korte pauze: Gebruik een komma (,) of een gedachtenstreepje met spaties (-).
 
-    # Langere adempauze: Zet een lege regel (dubbele Enter) tussen twee zinnen of alinea's. edge_tts verwerkt tekst in blokken, waardoor een lege regel een duidelijke pauze oplevert.
+Middellange pauze: Gebruik een punt (.), puntkomma (;) of dubbele punt (:).
 
-    # Extra lang wachten: Gebruik een weglatingsteken (...) aan het einde van een zin.
+Langere adempauze: Zet een lege regel (dubbele Enter) tussen twee zinnen of alinea's. edge_tts verwerkt tekst in blokken, waardoor een lege regel een duidelijke pauze oplevert.
 
-    # 2. Intonatie en nadruk beïnvloeden
-    # Vragende intonatie: Een vraagteken (?) laat de stem aan het eind van de zin duidelijk omhooggaan.
+Extra lang wachten: Gebruik een weglatingsteken (...) aan het einde van een zin.
 
-    # Kracht of enthousiasme: Een uitroepteken (!) geeft extra energie aan de zin (gebruik het spaarzaam, anders wordt het te theatraal).
+2. Intonatie en nadruk beïnvloeden
 
-    # Klemtoon op een woord: Zet het woord tussen aanhalingstekens ("woord") of maak er een korte bijzin van met komma's eromheen (bijv. Dat is, eerlijk gezegd, een groot verschil.). Hoofdletters (WOORD) werken soms, maar kunnen er ook toe leiden dat de stem het woord gaat spellen (W-O-O-R-D).
+Vragende intonatie: Een vraagteken (?) laat de stem aan het eind van de zin duidelijk omhooggaan.
 
-    # 3. Uitspraak corrigeren
-    # Fonetisch spellen: Spreekt de stem een Engelse term, medische term of afkorting verkeerd uit? Schrijf het uit zoals het klinkt in het Nederlands (bijv. checken als tsjekken, of LUMC als L-U-M-C of el-uu-em-see).
+Kracht of enthousiasme: Een uitroepteken (!) geeft extra energie aan de zin (gebruik het spaarzaam, anders wordt het te theatraal).
 
-    # Getallen en eenheden: Schrijf 100% of 2026 voluit als honderd procent of tweeduizend zesentwintig als de stem een onhandige klemtoon kiest.
+Klemtoon op een woord: Zet het woord tussen aanhalingstekens ("woord") of maak er een korte bijzin van met komma's eromheen (bijv. Dat is, eerlijk gezegd, een groot verschil.). Hoofdletters (WOORD) werken soms, maar kunnen er ook toe leiden dat de stem het woord gaat spellen (W-O-O-R-D).
+
+3. Uitspraak corrigeren
+
+Fonetisch spellen: Spreekt de stem een Engelse term, medische term of afkorting verkeerd uit? Schrijf het uit zoals het klinkt in het Nederlands (bijv. checken als tsjekken, of LUMC als L-U-M-C of el-uu-em-see).
+
+Getallen en eenheden: Schrijf 100% of 2026 voluit als honderd procent of tweeduizend zesentwintig als de stem een onhandige klemtoon kiest.
+""".strip()
 #endregion
 async def start_app() -> None:
     root = tk.Tk()
@@ -242,6 +247,43 @@ async def start_app() -> None:
 
     knoppen = tk.Frame(bediening)
     knoppen.pack(fill="x", pady=(10, 0))
+
+    def toon_schrijftips() -> None:
+        tips_venster = tk.Toplevel(root)
+        tips_venster.title("Schrijftips voor natuurlijke spraak")
+        tips_venster.geometry("680x500")
+        tips_venster.minsize(500, 350)
+        tips_venster.transient(root)
+
+        tekst_frame = tk.Frame(tips_venster, padx=12, pady=12)
+        tekst_frame.pack(fill="both", expand=True)
+        tips_tekst = tk.Text(
+            tekst_frame,
+            wrap="word",
+            font=("Segoe UI", 10),
+            padx=8,
+            pady=8,
+        )
+        scrollbar = ttk.Scrollbar(
+            tekst_frame,
+            orient="vertical",
+            command=tips_tekst.yview,
+        )
+        tips_tekst.configure(yscrollcommand=scrollbar.set)
+        tips_tekst.insert("1.0", SCHRIJFTIPS)
+        tips_tekst.config(state="disabled")
+        tips_tekst.pack(side="left", fill="both", expand=True)
+        scrollbar.pack(side="right", fill="y")
+
+        tk.Button(tips_venster, text="Sluiten", command=tips_venster.destroy).pack(
+            side="bottom",
+            pady=(0, 12),
+        )
+
+    tk.Button(knoppen, text="Schrijftips", command=toon_schrijftips).pack(
+        side="left",
+        padx=(0, 8),
+    )
     omzet_knop = tk.Button(knoppen, text="Omzetten naar MP3", width=18, command=maken)
     omzet_knop.pack(side="right", padx=(0, 8))
 
