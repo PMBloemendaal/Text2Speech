@@ -1,10 +1,10 @@
 ('C:\\Users\\PMBloemendaal\\My Drive\\Python '
- 'sources\\Test\\Text2SpeechTest\\dist\\TekstNaarSpraak.exe',
+ 'sources\\Text2Speech\\dist\\TekstNaarSpraak.exe',
  False,
  False,
  False,
  'C:\\Users\\PMBloemendaal\\My Drive\\Python '
- 'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\PyInstaller\\bootloader\\images\\icon-windowed.ico',
+ 'sources\\Text2Speech\\.venv\\Lib\\site-packages\\PyInstaller\\bootloader\\images\\icon-windowed.ico',
  None,
  False,
  False,
@@ -32,55 +32,54 @@
  None,
  None,
  'C:\\Users\\PMBloemendaal\\My Drive\\Python '
- 'sources\\Test\\Text2SpeechTest\\build_nieuw\\TekstNaarSpraak\\TekstNaarSpraak.pkg',
+ 'sources\\Text2Speech\\build_nieuw\\TekstNaarSpraak\\TekstNaarSpraak.pkg',
  [('pyi-contents-directory _internal', '', 'OPTION'),
   ('PYZ-00.pyz',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\build_nieuw\\TekstNaarSpraak\\PYZ-00.pyz',
+   'sources\\Text2Speech\\build_nieuw\\TekstNaarSpraak\\PYZ-00.pyz',
    'PYZ'),
   ('struct',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\build_nieuw\\TekstNaarSpraak\\localpycs\\struct.pyc',
+   'sources\\Text2Speech\\build_nieuw\\TekstNaarSpraak\\localpycs\\struct.pyc',
    'PYMODULE'),
   ('pyimod01_archive',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\build_nieuw\\TekstNaarSpraak\\localpycs\\pyimod01_archive.pyc',
+   'sources\\Text2Speech\\build_nieuw\\TekstNaarSpraak\\localpycs\\pyimod01_archive.pyc',
    'PYMODULE'),
   ('pyimod02_importers',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\build_nieuw\\TekstNaarSpraak\\localpycs\\pyimod02_importers.pyc',
+   'sources\\Text2Speech\\build_nieuw\\TekstNaarSpraak\\localpycs\\pyimod02_importers.pyc',
    'PYMODULE'),
   ('pyimod03_ctypes',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\build_nieuw\\TekstNaarSpraak\\localpycs\\pyimod03_ctypes.pyc',
+   'sources\\Text2Speech\\build_nieuw\\TekstNaarSpraak\\localpycs\\pyimod03_ctypes.pyc',
    'PYMODULE'),
   ('pyimod04_pywin32',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\build_nieuw\\TekstNaarSpraak\\localpycs\\pyimod04_pywin32.pyc',
+   'sources\\Text2Speech\\build_nieuw\\TekstNaarSpraak\\localpycs\\pyimod04_pywin32.pyc',
    'PYMODULE'),
   ('pyiboot01_bootstrap',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
    'PYSOURCE'),
   ('pyi_rth_inspect',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
    'PYSOURCE'),
   ('pyi_rth_pkgutil',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
    'PYSOURCE'),
   ('pyi_rth_multiprocessing',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
    'PYSOURCE'),
   ('pyi_rth__tkinter',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth__tkinter.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth__tkinter.py',
    'PYSOURCE'),
   ('spreek',
-   'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\spreek.py',
+   'C:\\Users\\PMBloemendaal\\My Drive\\Python sources\\Text2Speech\\spreek.py',
    'PYSOURCE'),
   ('python314.dll', 'C:\\Program Files\\Python314\\python314.dll', 'BINARY'),
   ('select.pyd', 'C:\\Program Files\\Python314\\DLLs\\select.pyd', 'EXTENSION'),
@@ -112,16 +111,16 @@
   ('_queue.pyd', 'C:\\Program Files\\Python314\\DLLs\\_queue.pyd', 'EXTENSION'),
   ('yarl\\_quoting_c.cp314-win_amd64.pyd',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\yarl\\_quoting_c.cp314-win_amd64.pyd',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\yarl\\_quoting_c.cp314-win_amd64.pyd',
    'EXTENSION'),
   ('propcache\\_helpers_c.cp314-win_amd64.pyd',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\propcache\\_helpers_c.cp314-win_amd64.pyd',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\propcache\\_helpers_c.cp314-win_amd64.pyd',
    'EXTENSION'),
   ('_wmi.pyd', 'C:\\Program Files\\Python314\\DLLs\\_wmi.pyd', 'EXTENSION'),
   ('multidict\\_multidict.cp314-win_amd64.pyd',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\multidict\\_multidict.cp314-win_amd64.pyd',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\multidict\\_multidict.cp314-win_amd64.pyd',
    'EXTENSION'),
   ('_asyncio.pyd',
    'C:\\Program Files\\Python314\\DLLs\\_asyncio.pyd',
@@ -131,23 +130,23 @@
    'EXTENSION'),
   ('aiohttp\\_http_writer.cp314-win_amd64.pyd',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\_http_writer.cp314-win_amd64.pyd',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\_http_writer.cp314-win_amd64.pyd',
    'EXTENSION'),
   ('aiohttp\\_http_parser.cp314-win_amd64.pyd',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\_http_parser.cp314-win_amd64.pyd',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\_http_parser.cp314-win_amd64.pyd',
    'EXTENSION'),
   ('frozenlist\\_frozenlist.cp314-win_amd64.pyd',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\frozenlist\\_frozenlist.cp314-win_amd64.pyd',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\frozenlist\\_frozenlist.cp314-win_amd64.pyd',
    'EXTENSION'),
   ('aiohttp\\_websocket\\mask.cp314-win_amd64.pyd',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\_websocket\\mask.cp314-win_amd64.pyd',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\_websocket\\mask.cp314-win_amd64.pyd',
    'EXTENSION'),
   ('aiohttp\\_websocket\\reader_c.cp314-win_amd64.pyd',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\_websocket\\reader_c.cp314-win_amd64.pyd',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\_websocket\\reader_c.cp314-win_amd64.pyd',
    'EXTENSION'),
   ('_uuid.pyd', 'C:\\Program Files\\Python314\\DLLs\\_uuid.pyd', 'EXTENSION'),
   ('_tkinter.pyd',
@@ -176,44 +175,44 @@
    'BINARY'),
   ('tcl90.dll', 'C:\\Program Files\\Python314\\DLLs\\tcl90.dll', 'BINARY'),
   ('zlib1.dll', 'C:\\Program Files\\Python314\\DLLs\\zlib1.dll', 'BINARY'),
-  ('certifi\\cacert.pem',
-   'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\certifi\\cacert.pem',
-   'DATA'),
   ('certifi\\py.typed',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\certifi\\py.typed',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\certifi\\py.typed',
    'DATA'),
-  ('attrs-26.1.0.dist-info\\WHEEL',
+  ('certifi\\cacert.pem',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attrs-26.1.0.dist-info\\WHEEL',
-   'DATA'),
-  ('attrs-26.1.0.dist-info\\licenses\\LICENSE',
-   'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attrs-26.1.0.dist-info\\licenses\\LICENSE',
-   'DATA'),
-  ('attrs-26.1.0.dist-info\\RECORD',
-   'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attrs-26.1.0.dist-info\\RECORD',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\certifi\\cacert.pem',
    'DATA'),
   ('attrs-26.1.0.dist-info\\INSTALLER',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attrs-26.1.0.dist-info\\INSTALLER',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attrs-26.1.0.dist-info\\INSTALLER',
+   'DATA'),
+  ('attrs-26.1.0.dist-info\\licenses\\LICENSE',
+   'C:\\Users\\PMBloemendaal\\My Drive\\Python '
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attrs-26.1.0.dist-info\\licenses\\LICENSE',
+   'DATA'),
+  ('attrs-26.1.0.dist-info\\RECORD',
+   'C:\\Users\\PMBloemendaal\\My Drive\\Python '
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attrs-26.1.0.dist-info\\RECORD',
+   'DATA'),
+  ('attrs-26.1.0.dist-info\\WHEEL',
+   'C:\\Users\\PMBloemendaal\\My Drive\\Python '
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attrs-26.1.0.dist-info\\WHEEL',
    'DATA'),
   ('attrs-26.1.0.dist-info\\METADATA',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attrs-26.1.0.dist-info\\METADATA',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attrs-26.1.0.dist-info\\METADATA',
    'DATA'),
   ('base_library.zip',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\build_nieuw\\TekstNaarSpraak\\base_library.zip',
+   'sources\\Text2Speech\\build_nieuw\\TekstNaarSpraak\\base_library.zip',
    'DATA')],
  [],
  False,
  False,
- 1796800005,
+ 1796884691,
  [('runw.exe',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\PyInstaller\\bootloader\\Windows-64bit-intel\\runw.exe',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\PyInstaller\\bootloader\\Windows-64bit-intel\\runw.exe',
    'EXECUTABLE')],
  'C:\\Program Files\\Python314\\python314.dll')

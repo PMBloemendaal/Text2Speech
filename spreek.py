@@ -60,7 +60,7 @@ SSML_TEKST = """
 
     # Getallen en eenheden: Schrijf 100% of 2026 voluit als honderd procent of tweeduizend zesentwintig als de stem een onhandige klemtoon kiest.
 #endregion
-def vraag_tekst() -> tuple[str, Path, str, str, str, str] | None:
+async def start_app() -> None:
     root = tk.Tk()
     root.title("Tekst naar spraak")
     root.geometry("760x700")
@@ -158,10 +158,47 @@ def vraag_tekst() -> tuple[str, Path, str, str, str, str] | None:
     tekstvak.insert("1.0", TEKST.strip())
     tekstvak.pack(fill="both", expand=True)
 
-    resultaat: tuple[str, Path, str, str, str, str] | None = None
+    status_label = tk.Label(bediening, anchor="w")
+    status_label.pack(fill="x", pady=(6, 0))
+    venster_open = True
+    opslaan_taak: asyncio.Task[None] | None = None
+
+    async def sla_op(
+        tekst: str,
+        uitvoer: Path,
+        stem: str,
+        rate: str,
+        pitch: str,
+        volume: str,
+    ) -> None:
+        try:
+            communicate = edge_tts.Communicate(
+                text=tekst,
+                voice=stem,
+                rate=rate,
+                pitch=pitch,
+                volume=volume,
+            )
+            await communicate.save(str(uitvoer))
+        except Exception as error:
+            print(f"Opslaan mislukt: {error}")
+            if venster_open:
+                status_label.config(text="Opslaan mislukt.")
+                messagebox.showerror(
+                    "Opslaan mislukt",
+                    f"Het MP3-bestand kon niet worden opgeslagen:\n{error}",
+                    parent=root,
+                )
+        else:
+            print(f"Opgeslagen als: {uitvoer.resolve()}")
+            if venster_open:
+                status_label.config(text=f"Opgeslagen als: {uitvoer.resolve()}")
+        finally:
+            if venster_open:
+                omzet_knop.config(state="normal")
 
     def maken() -> None:
-        nonlocal resultaat
+        nonlocal opslaan_taak
         tekst = tekstvak.get("1.0", "end-1c").strip()
         pad = pad_invoer.get().strip()
         if not tekst:
@@ -170,47 +207,39 @@ def vraag_tekst() -> tuple[str, Path, str, str, str, str] | None:
         if not pad:
             messagebox.showerror("Geen bestandsnaam", "Voer een bestandspad in.", parent=root)
             return
-        resultaat = (
-            tekst,
-            Path(pad),
-            stem_var.get(),
-            f"{rate_var.get():+d}%",
-            f"{pitch_var.get():+d}Hz",
-            f"{volume_var.get():+d}%",
+        omzet_knop.config(state="disabled")
+        status_label.config(text="Bezig met omzetten...")
+        opslaan_taak = asyncio.create_task(
+            sla_op(
+                tekst,
+                Path(pad),
+                stem_var.get(),
+                f"{rate_var.get():+d}%",
+                f"{pitch_var.get():+d}Hz",
+                f"{volume_var.get():+d}%",
+            )
         )
-        root.destroy()
 
-    def annuleren() -> None:
+    def sluiten() -> None:
+        nonlocal venster_open
+        venster_open = False
         root.destroy()
 
     knoppen = tk.Frame(bediening)
     knoppen.pack(fill="x", pady=(10, 0))
-    tk.Button(knoppen, text="Annuleren", width=12, command=annuleren).pack(side="right")
-    tk.Button(knoppen, text="Omzetten naar MP3", width=18, command=maken).pack(
-        side="right", padx=(0, 8)
-    )
+    omzet_knop = tk.Button(knoppen, text="Omzetten naar MP3", width=18, command=maken)
+    omzet_knop.pack(side="right", padx=(0, 8))
 
-    root.bind("<Escape>", lambda event: annuleren())
-    root.mainloop()
-    return resultaat
+    root.protocol("WM_DELETE_WINDOW", sluiten)
+    while venster_open:
+        root.update()
+        await asyncio.sleep(0.01)
+    if opslaan_taak is not None:
+        await opslaan_taak
 
 
 async def main() -> None:
-    invoer = vraag_tekst()
-    if invoer is None:
-        print("Geannuleerd.")
-        return
-
-    tekst, uitvoer, stem, rate, pitch, volume = invoer
-    communicate = edge_tts.Communicate(
-        text=tekst,
-        voice=stem,
-        rate=rate,
-        pitch=pitch,
-        volume=volume,
-    )
-    await communicate.save(str(uitvoer))
-    print(f"Opgeslagen als: {uitvoer.resolve()}")
+    await start_app()
 
 if __name__ == "__main__":
     asyncio.run(main())

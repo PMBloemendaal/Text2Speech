@@ -1,5 +1,5 @@
 ('C:\\Users\\PMBloemendaal\\My Drive\\Python '
- 'sources\\Test\\Text2SpeechTest\\build_nieuw\\TekstNaarSpraak\\PYZ-00.pyz',
+ 'sources\\Text2Speech\\build_nieuw\\TekstNaarSpraak\\PYZ-00.pyz',
  [('__future__',
    'C:\\Program Files\\Python314\\Lib\\__future__.py',
    'PYMODULE'),
@@ -32,235 +32,235 @@
    'PYMODULE'),
   ('aiohappyeyeballs',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\__init__.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\__init__.py',
    'PYMODULE'),
   ('aiohappyeyeballs._staggered',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\_staggered.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\_staggered.py',
    'PYMODULE'),
   ('aiohappyeyeballs.impl',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\impl.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\impl.py',
    'PYMODULE'),
   ('aiohappyeyeballs.types',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\types.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\types.py',
    'PYMODULE'),
   ('aiohappyeyeballs.utils',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\utils.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohappyeyeballs\\utils.py',
    'PYMODULE'),
   ('aiohttp',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\__init__.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\__init__.py',
    'PYMODULE'),
   ('aiohttp._cookie_helpers',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\_cookie_helpers.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\_cookie_helpers.py',
    'PYMODULE'),
   ('aiohttp._websocket',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\_websocket\\__init__.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\_websocket\\__init__.py',
    'PYMODULE'),
   ('aiohttp._websocket.helpers',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\_websocket\\helpers.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\_websocket\\helpers.py',
    'PYMODULE'),
   ('aiohttp._websocket.models',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\_websocket\\models.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\_websocket\\models.py',
    'PYMODULE'),
   ('aiohttp._websocket.reader',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\_websocket\\reader.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\_websocket\\reader.py',
    'PYMODULE'),
   ('aiohttp._websocket.reader_py',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\_websocket\\reader_py.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\_websocket\\reader_py.py',
    'PYMODULE'),
   ('aiohttp._websocket.writer',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\_websocket\\writer.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\_websocket\\writer.py',
    'PYMODULE'),
   ('aiohttp.abc',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\abc.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\abc.py',
    'PYMODULE'),
   ('aiohttp.base_protocol',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\base_protocol.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\base_protocol.py',
    'PYMODULE'),
   ('aiohttp.client',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\client.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\client.py',
    'PYMODULE'),
   ('aiohttp.client_exceptions',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\client_exceptions.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\client_exceptions.py',
    'PYMODULE'),
   ('aiohttp.client_middleware_digest_auth',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\client_middleware_digest_auth.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\client_middleware_digest_auth.py',
    'PYMODULE'),
   ('aiohttp.client_middlewares',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\client_middlewares.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\client_middlewares.py',
    'PYMODULE'),
   ('aiohttp.client_proto',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\client_proto.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\client_proto.py',
    'PYMODULE'),
   ('aiohttp.client_reqrep',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\client_reqrep.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\client_reqrep.py',
    'PYMODULE'),
   ('aiohttp.client_ws',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\client_ws.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\client_ws.py',
    'PYMODULE'),
   ('aiohttp.compression_utils',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\compression_utils.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\compression_utils.py',
    'PYMODULE'),
   ('aiohttp.connector',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\connector.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\connector.py',
    'PYMODULE'),
   ('aiohttp.cookiejar',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\cookiejar.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\cookiejar.py',
    'PYMODULE'),
   ('aiohttp.formdata',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\formdata.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\formdata.py',
    'PYMODULE'),
   ('aiohttp.hdrs',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\hdrs.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\hdrs.py',
    'PYMODULE'),
   ('aiohttp.helpers',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\helpers.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\helpers.py',
    'PYMODULE'),
   ('aiohttp.http',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\http.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\http.py',
    'PYMODULE'),
   ('aiohttp.http_exceptions',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\http_exceptions.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\http_exceptions.py',
    'PYMODULE'),
   ('aiohttp.http_parser',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\http_parser.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\http_parser.py',
    'PYMODULE'),
   ('aiohttp.http_websocket',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\http_websocket.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\http_websocket.py',
    'PYMODULE'),
   ('aiohttp.http_writer',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\http_writer.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\http_writer.py',
    'PYMODULE'),
   ('aiohttp.log',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\log.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\log.py',
    'PYMODULE'),
   ('aiohttp.multipart',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\multipart.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\multipart.py',
    'PYMODULE'),
   ('aiohttp.payload',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\payload.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\payload.py',
    'PYMODULE'),
   ('aiohttp.payload_streamer',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\payload_streamer.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\payload_streamer.py',
    'PYMODULE'),
   ('aiohttp.resolver',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\resolver.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\resolver.py',
    'PYMODULE'),
   ('aiohttp.streams',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\streams.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\streams.py',
    'PYMODULE'),
   ('aiohttp.tcp_helpers',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\tcp_helpers.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\tcp_helpers.py',
    'PYMODULE'),
   ('aiohttp.tracing',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\tracing.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\tracing.py',
    'PYMODULE'),
   ('aiohttp.typedefs',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\typedefs.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\typedefs.py',
    'PYMODULE'),
   ('aiohttp.web',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\web.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\web.py',
    'PYMODULE'),
   ('aiohttp.web_app',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\web_app.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\web_app.py',
    'PYMODULE'),
   ('aiohttp.web_exceptions',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\web_exceptions.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\web_exceptions.py',
    'PYMODULE'),
   ('aiohttp.web_fileresponse',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\web_fileresponse.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\web_fileresponse.py',
    'PYMODULE'),
   ('aiohttp.web_log',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\web_log.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\web_log.py',
    'PYMODULE'),
   ('aiohttp.web_middlewares',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\web_middlewares.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\web_middlewares.py',
    'PYMODULE'),
   ('aiohttp.web_protocol',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\web_protocol.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\web_protocol.py',
    'PYMODULE'),
   ('aiohttp.web_request',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\web_request.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\web_request.py',
    'PYMODULE'),
   ('aiohttp.web_response',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\web_response.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\web_response.py',
    'PYMODULE'),
   ('aiohttp.web_routedef',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\web_routedef.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\web_routedef.py',
    'PYMODULE'),
   ('aiohttp.web_runner',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\web_runner.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\web_runner.py',
    'PYMODULE'),
   ('aiohttp.web_server',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\web_server.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\web_server.py',
    'PYMODULE'),
   ('aiohttp.web_urldispatcher',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\web_urldispatcher.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\web_urldispatcher.py',
    'PYMODULE'),
   ('aiohttp.web_ws',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\web_ws.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\web_ws.py',
    'PYMODULE'),
   ('aiohttp.worker',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiohttp\\worker.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiohttp\\worker.py',
    'PYMODULE'),
   ('aiosignal',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\aiosignal\\__init__.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\aiosignal\\__init__.py',
    'PYMODULE'),
   ('annotationlib',
    'C:\\Program Files\\Python314\\Lib\\annotationlib.py',
@@ -368,55 +368,55 @@
    'PYMODULE'),
   ('attr',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attr\\__init__.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attr\\__init__.py',
    'PYMODULE'),
   ('attr._cmp',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attr\\_cmp.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attr\\_cmp.py',
    'PYMODULE'),
   ('attr._compat',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attr\\_compat.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attr\\_compat.py',
    'PYMODULE'),
   ('attr._config',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attr\\_config.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attr\\_config.py',
    'PYMODULE'),
   ('attr._funcs',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attr\\_funcs.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attr\\_funcs.py',
    'PYMODULE'),
   ('attr._make',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attr\\_make.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attr\\_make.py',
    'PYMODULE'),
   ('attr._next_gen',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attr\\_next_gen.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attr\\_next_gen.py',
    'PYMODULE'),
   ('attr._version_info',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attr\\_version_info.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attr\\_version_info.py',
    'PYMODULE'),
   ('attr.converters',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attr\\converters.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attr\\converters.py',
    'PYMODULE'),
   ('attr.exceptions',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attr\\exceptions.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attr\\exceptions.py',
    'PYMODULE'),
   ('attr.filters',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attr\\filters.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attr\\filters.py',
    'PYMODULE'),
   ('attr.setters',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attr\\setters.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attr\\setters.py',
    'PYMODULE'),
   ('attr.validators',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\attr\\validators.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\attr\\validators.py',
    'PYMODULE'),
   ('base64', 'C:\\Program Files\\Python314\\Lib\\base64.py', 'PYMODULE'),
   ('bisect', 'C:\\Program Files\\Python314\\Lib\\bisect.py', 'PYMODULE'),
@@ -424,11 +424,11 @@
   ('calendar', 'C:\\Program Files\\Python314\\Lib\\calendar.py', 'PYMODULE'),
   ('certifi',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\certifi\\__init__.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\certifi\\__init__.py',
    'PYMODULE'),
   ('certifi.core',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\certifi\\core.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\certifi\\core.py',
    'PYMODULE'),
   ('codeop', 'C:\\Program Files\\Python314\\Lib\\codeop.py', 'PYMODULE'),
   ('compression',
@@ -500,59 +500,59 @@
   ('dis', 'C:\\Program Files\\Python314\\Lib\\dis.py', 'PYMODULE'),
   ('edge_tts',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\edge_tts\\__init__.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\edge_tts\\__init__.py',
    'PYMODULE'),
   ('edge_tts.communicate',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\edge_tts\\communicate.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\edge_tts\\communicate.py',
    'PYMODULE'),
   ('edge_tts.config',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\edge_tts\\config.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\edge_tts\\config.py',
    'PYMODULE'),
   ('edge_tts.constants',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\edge_tts\\constants.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\edge_tts\\constants.py',
    'PYMODULE'),
   ('edge_tts.drm',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\edge_tts\\drm.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\edge_tts\\drm.py',
    'PYMODULE'),
   ('edge_tts.exceptions',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\edge_tts\\exceptions.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\edge_tts\\exceptions.py',
    'PYMODULE'),
   ('edge_tts.network',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\edge_tts\\network.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\edge_tts\\network.py',
    'PYMODULE'),
   ('edge_tts.protocol',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\edge_tts\\protocol.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\edge_tts\\protocol.py',
    'PYMODULE'),
   ('edge_tts.srt',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\edge_tts\\srt.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\edge_tts\\srt.py',
    'PYMODULE'),
   ('edge_tts.submaker',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\edge_tts\\submaker.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\edge_tts\\submaker.py',
    'PYMODULE'),
   ('edge_tts.text',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\edge_tts\\text.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\edge_tts\\text.py',
    'PYMODULE'),
   ('edge_tts.typing',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\edge_tts\\typing.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\edge_tts\\typing.py',
    'PYMODULE'),
   ('edge_tts.version',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\edge_tts\\version.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\edge_tts\\version.py',
    'PYMODULE'),
   ('edge_tts.voices',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\edge_tts\\voices.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\edge_tts\\voices.py',
    'PYMODULE'),
   ('email',
    'C:\\Program Files\\Python314\\Lib\\email\\__init__.py',
@@ -618,7 +618,7 @@
   ('fractions', 'C:\\Program Files\\Python314\\Lib\\fractions.py', 'PYMODULE'),
   ('frozenlist',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\frozenlist\\__init__.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\frozenlist\\__init__.py',
    'PYMODULE'),
   ('ftplib', 'C:\\Program Files\\Python314\\Lib\\ftplib.py', 'PYMODULE'),
   ('getopt', 'C:\\Program Files\\Python314\\Lib\\getopt.py', 'PYMODULE'),
@@ -643,27 +643,27 @@
    'PYMODULE'),
   ('idna',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\idna\\__init__.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\idna\\__init__.py',
    'PYMODULE'),
   ('idna.core',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\idna\\core.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\idna\\core.py',
    'PYMODULE'),
   ('idna.idnadata',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\idna\\idnadata.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\idna\\idnadata.py',
    'PYMODULE'),
   ('idna.intranges',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\idna\\intranges.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\idna\\intranges.py',
    'PYMODULE'),
   ('idna.package_data',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\idna\\package_data.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\idna\\package_data.py',
    'PYMODULE'),
   ('idna.uts46data',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\idna\\uts46data.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\idna\\uts46data.py',
    'PYMODULE'),
   ('importlib',
    'C:\\Program Files\\Python314\\Lib\\importlib\\__init__.py',
@@ -750,19 +750,19 @@
   ('mimetypes', 'C:\\Program Files\\Python314\\Lib\\mimetypes.py', 'PYMODULE'),
   ('multidict',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\multidict\\__init__.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\multidict\\__init__.py',
    'PYMODULE'),
   ('multidict._abc',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\multidict\\_abc.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\multidict\\_abc.py',
    'PYMODULE'),
   ('multidict._compat',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\multidict\\_compat.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\multidict\\_compat.py',
    'PYMODULE'),
   ('multidict._multidict_py',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\multidict\\_multidict_py.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\multidict\\_multidict_py.py',
    'PYMODULE'),
   ('multiprocessing',
    'C:\\Program Files\\Python314\\Lib\\multiprocessing\\__init__.py',
@@ -848,19 +848,19 @@
   ('pprint', 'C:\\Program Files\\Python314\\Lib\\pprint.py', 'PYMODULE'),
   ('propcache',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\propcache\\__init__.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\propcache\\__init__.py',
    'PYMODULE'),
   ('propcache._helpers',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\propcache\\_helpers.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\propcache\\_helpers.py',
    'PYMODULE'),
   ('propcache._helpers_py',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\propcache\\_helpers_py.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\propcache\\_helpers_py.py',
    'PYMODULE'),
   ('propcache.api',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\propcache\\api.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\propcache\\api.py',
    'PYMODULE'),
   ('py_compile',
    'C:\\Program Files\\Python314\\Lib\\py_compile.py',
@@ -926,7 +926,7 @@
   ('typing', 'C:\\Program Files\\Python314\\Lib\\typing.py', 'PYMODULE'),
   ('typing_extensions',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\typing_extensions.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\typing_extensions.py',
    'PYMODULE'),
   ('urllib',
    'C:\\Program Files\\Python314\\Lib\\urllib\\__init__.py',
@@ -977,35 +977,35 @@
    'PYMODULE'),
   ('yarl',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\yarl\\__init__.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\yarl\\__init__.py',
    'PYMODULE'),
   ('yarl._parse',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\yarl\\_parse.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\yarl\\_parse.py',
    'PYMODULE'),
   ('yarl._path',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\yarl\\_path.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\yarl\\_path.py',
    'PYMODULE'),
   ('yarl._query',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\yarl\\_query.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\yarl\\_query.py',
    'PYMODULE'),
   ('yarl._quoters',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\yarl\\_quoters.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\yarl\\_quoters.py',
    'PYMODULE'),
   ('yarl._quoting',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\yarl\\_quoting.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\yarl\\_quoting.py',
    'PYMODULE'),
   ('yarl._quoting_py',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\yarl\\_quoting_py.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\yarl\\_quoting_py.py',
    'PYMODULE'),
   ('yarl._url',
    'C:\\Users\\PMBloemendaal\\My Drive\\Python '
-   'sources\\Test\\Text2SpeechTest\\.venv\\Lib\\site-packages\\yarl\\_url.py',
+   'sources\\Text2Speech\\.venv\\Lib\\site-packages\\yarl\\_url.py',
    'PYMODULE'),
   ('zipfile',
    'C:\\Program Files\\Python314\\Lib\\zipfile\\__init__.py',
