@@ -1,14 +1,14 @@
-#pip install edge-tts
+#pip install -r requirements.txt
 #edge-tts --list-voices | findstr nl-NL
 
 import asyncio
-import os
 from pathlib import Path
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 from xml.sax.saxutils import escape
 import edge_tts
 from edge_tts.text import remove_incompatible_characters
+import pygame
 
 TEKST = """
 Goedemiddag. Dit is een voorbeeld van een natuurlijk klinkende Nederlandse stem,
@@ -131,6 +131,60 @@ def maak_ssml_chunks(
     return chunks
 
 
+class Mp3Speler:
+    def __init__(self) -> None:
+        if pygame.mixer.get_init() is None:
+            pygame.mixer.init()
+        self._bestand: Path | None = None
+        self._gepauzeerd = False
+
+    @property
+    def status(self) -> str:
+        if self._bestand is None:
+            return "leeg"
+        if self._gepauzeerd:
+            return "gepauzeerd"
+        if pygame.mixer.music.get_busy():
+            return "afspelen"
+        return "gestopt"
+
+    def speel(self, bestand: Path) -> None:
+        pygame.mixer.music.load(str(bestand.resolve()))
+        self._bestand = bestand
+        self._gepauzeerd = False
+        pygame.mixer.music.play()
+
+    def hervat(self) -> None:
+        if self._bestand is None:
+            raise RuntimeError("Er is nog geen MP3 geladen.")
+        if self._gepauzeerd:
+            pygame.mixer.music.unpause()
+            self._gepauzeerd = False
+        else:
+            pygame.mixer.music.play()
+
+    def pauze(self) -> None:
+        if self.status == "afspelen":
+            pygame.mixer.music.pause()
+            self._gepauzeerd = True
+
+    def stop(self) -> None:
+        if self._bestand is not None:
+            pygame.mixer.music.stop()
+        self._gepauzeerd = False
+
+    def ontlaad(self) -> None:
+        if self._bestand is not None:
+            pygame.mixer.music.stop()
+            pygame.mixer.music.unload()
+        self._bestand = None
+        self._gepauzeerd = False
+
+    def sluiten(self) -> None:
+        self.ontlaad()
+        pygame.mixer.quit()
+
+
 async def start_app() -> None:
     root = tk.Tk()
     root.title("Tekst naar spraak")
@@ -246,6 +300,109 @@ async def start_app() -> None:
     status_label.pack(fill="x", pady=(6, 0))
     venster_open = True
     opslaan_taak: asyncio.Task[None] | None = None
+    speler: Mp3Speler | None = None
+    omzetting_bezig = False
+    omzetting_gereed = False
+    afspelen_knop: tk.Button | None = None
+    pauze_knop: tk.Button | None = None
+    stop_knop: tk.Button | None = None
+    omzet_knop: tk.Button | None = None
+
+    def werk_afspeelknoppen_bij() -> None:
+        if (
+            afspelen_knop is None
+            or pauze_knop is None
+            or stop_knop is None
+            or omzet_knop is None
+        ):
+            return
+        status = speler.status if speler is not None and omzetting_gereed else "leeg"
+        if status == "leeg" or omzetting_bezig:
+            afspelen_knop.config(state="disabled")
+            pauze_knop.config(state="disabled")
+            stop_knop.config(state="disabled")
+        else:
+            afspelen_knop.config(
+                state="disabled" if status == "afspelen" else "normal"
+            )
+            pauze_knop.config(
+                state="normal" if status == "afspelen" else "disabled"
+            )
+            stop_knop.config(
+                state="normal" if status in ("afspelen", "gepauzeerd") else "disabled"
+            )
+        omzet_knop.config(
+            state=(
+                "disabled"
+                if omzetting_bezig or status in ("afspelen", "gepauzeerd")
+                else "normal"
+            )
+        )
+
+    def controleer_afspelen() -> None:
+        if not venster_open:
+            return
+        try:
+            werk_afspeelknoppen_bij()
+        except Exception as error:
+            print(f"Interne speler niet beschikbaar: {error}")
+            status_label.config(text=f"Interne speler niet beschikbaar: {error}")
+            if afspelen_knop is not None:
+                afspelen_knop.config(state="disabled")
+            if pauze_knop is not None:
+                pauze_knop.config(state="disabled")
+            if stop_knop is not None:
+                stop_knop.config(state="disabled")
+            if omzet_knop is not None and not omzetting_bezig:
+                omzet_knop.config(state="normal")
+            return
+        root.after(300, controleer_afspelen)
+
+    def afspelen() -> None:
+        if speler is None or not omzetting_gereed:
+            return
+        try:
+            speler.hervat()
+            werk_afspeelknoppen_bij()
+        except Exception as error:
+            print(f"Afspelen mislukt: {error}")
+            status_label.config(text=f"Afspelen mislukt: {error}")
+            messagebox.showerror(
+                "Afspelen mislukt",
+                f"De audio kon niet worden afgespeeld:\n{error}",
+                parent=root,
+            )
+
+    def pauzeren() -> None:
+        if speler is None:
+            return
+        try:
+            speler.pauze()
+            werk_afspeelknoppen_bij()
+        except Exception as error:
+            print(f"Pauzeren mislukt: {error}")
+            status_label.config(text=f"Pauzeren mislukt: {error}")
+            messagebox.showerror(
+                "Pauzeren mislukt",
+                f"De audio kon niet worden gepauzeerd:\n{error}",
+                parent=root,
+            )
+
+    def stop_afspelen() -> None:
+        if speler is None:
+            return
+        try:
+            speler.stop()
+            werk_afspeelknoppen_bij()
+            status_label.config(text="Afspelen gestopt.")
+        except Exception as error:
+            print(f"Stoppen mislukt: {error}")
+            status_label.config(text=f"Stoppen mislukt: {error}")
+            messagebox.showerror(
+                "Stoppen mislukt",
+                f"De audio kon niet worden gestopt:\n{error}",
+                parent=root,
+            )
 
     async def sla_op(
         tekst: str,
@@ -256,49 +413,62 @@ async def start_app() -> None:
         volume: str,
         klemtoon_ranges: tuple[tuple[int, int], ...],
     ) -> None:
+        nonlocal speler, omzetting_bezig, omzetting_gereed
         try:
+            if speler is not None:
+                speler.ontlaad()
             communicate = edge_tts.Communicate(
                 text=tekst,
                 voice=stem,
                 rate=rate,
                 pitch=pitch,
                 volume=volume,
+                max_retries=4,
+                retry_delay=1.0,
             )
             communicate.texts = maak_ssml_chunks(tekst, klemtoon_ranges)
             await communicate.save(str(uitvoer))
         except Exception as error:
-            print(f"Opslaan mislukt: {error}")
+            print(f"Omzetten mislukt: {error}")
             if venster_open:
-                status_label.config(text="Opslaan mislukt.")
+                status_label.config(text="Omzetten mislukt.")
                 messagebox.showerror(
-                    "Opslaan mislukt",
-                    f"Het MP3-bestand kon niet worden opgeslagen:\n{error}",
+                    "Omzetten mislukt",
+                    f"Het MP3-bestand kon niet worden gemaakt:\n{error}",
                     parent=root,
                 )
         else:
             print(f"Opgeslagen als: {uitvoer.resolve()}")
+            omzetting_gereed = True
+            if not venster_open:
+                return
             try:
-                os.startfile(str(uitvoer))
-            except OSError as error:
-                print(f"Afspelen mislukt: {error}")
+                if speler is None:
+                    speler = Mp3Speler()
+                speler.speel(uitvoer)
+            except Exception as error:
+                print(f"Intern afspelen mislukt: {error}")
                 if venster_open:
-                    status_label.config(text="Opgeslagen, maar afspelen is mislukt.")
+                    status_label.config(
+                        text="Opgeslagen, maar intern afspelen is mislukt."
+                    )
                     messagebox.showwarning(
-                        "Afspelen mislukt",
-                        f"Het MP3-bestand is opgeslagen, maar kon niet worden afgespeeld:\n{error}",
+                        "Intern afspelen mislukt",
+                        f"Het MP3-bestand is opgeslagen, maar kon niet intern worden afgespeeld:\n{error}",
                         parent=root,
                     )
             else:
                 if venster_open:
                     status_label.config(
-                        text=f"Opgeslagen en geopend: {uitvoer.resolve()}"
+                        text=f"Opgeslagen en wordt intern afgespeeld: {uitvoer.resolve()}"
                     )
         finally:
+            omzetting_bezig = False
             if venster_open:
-                omzet_knop.config(state="normal")
+                werk_afspeelknoppen_bij()
 
     def maken() -> None:
-        nonlocal opslaan_taak
+        nonlocal opslaan_taak, omzetting_bezig, omzetting_gereed
         volledige_tekst = tekstvak.get("1.0", "end-1c")
         voorloop_witruimte = len(volledige_tekst) - len(volledige_tekst.lstrip())
         tekst = volledige_tekst.strip()
@@ -319,8 +489,10 @@ async def start_app() -> None:
                 tekstvak.tag_ranges("klemtoon")[1::2],
             )
         )
-        omzet_knop.config(state="disabled")
+        omzetting_bezig = True
+        omzetting_gereed = False
         status_label.config(text="Bezig met omzetten...")
+        werk_afspeelknoppen_bij()
         opslaan_taak = asyncio.create_task(
             sla_op(
                 tekst,
@@ -335,6 +507,16 @@ async def start_app() -> None:
 
     def sluiten() -> None:
         nonlocal venster_open
+        if speler is not None:
+            try:
+                speler.sluiten()
+            except Exception as error:
+                print(f"Interne speler afsluiten mislukt: {error}")
+                messagebox.showwarning(
+                    "Speler afsluiten mislukt",
+                    f"De interne speler kon niet netjes worden afgesloten:\n{error}",
+                    parent=root,
+                )
         venster_open = False
         root.destroy()
 
@@ -381,9 +563,36 @@ async def start_app() -> None:
         side="left",
         padx=(0, 8),
     )
-    omzet_knop = tk.Button(knoppen, text="Omzetten naar MP3", width=18, command=maken)
+    afspelen_knop = tk.Button(
+        knoppen,
+        text="Afspelen",
+        state="disabled",
+        command=afspelen,
+    )
+    afspelen_knop.pack(side="left", padx=(0, 8))
+    pauze_knop = tk.Button(
+        knoppen,
+        text="Pauze",
+        state="disabled",
+        command=pauzeren,
+    )
+    pauze_knop.pack(side="left", padx=(0, 8))
+    stop_knop = tk.Button(
+        knoppen,
+        text="Stop",
+        state="disabled",
+        command=stop_afspelen,
+    )
+    stop_knop.pack(side="left", padx=(0, 8))
+    omzet_knop = tk.Button(
+        knoppen,
+        text="Omzetten naar MP3",
+        width=18,
+        command=maken,
+    )
     omzet_knop.pack(side="right", padx=(0, 8))
 
+    root.after(300, controleer_afspelen)
     root.protocol("WM_DELETE_WINDOW", sluiten)
     while venster_open:
         root.update()
