@@ -6,7 +6,9 @@ import os
 from pathlib import Path
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
+from xml.sax.saxutils import escape
 import edge_tts
+from edge_tts.text import remove_incompatible_characters
 
 TEKST = """
 Goedemiddag. Dit is een voorbeeld van een natuurlijk klinkende Nederlandse stem,
@@ -66,6 +68,69 @@ Fonetisch spellen: Spreekt de stem een Engelse term, medische term of afkorting 
 Getallen en eenheden: Schrijf 100% of 2026 voluit als honderd procent of tweeduizend zesentwintig als de stem een onhandige klemtoon kiest.
 """.strip()
 #endregion
+
+
+def maak_ssml_chunks(
+    tekst: str,
+    klemtoon_ranges: tuple[tuple[int, int], ...],
+) -> list[bytes]:
+    tekst = remove_incompatible_characters(tekst)
+    ranges = sorted(
+        (max(0, begin), min(len(tekst), einde))
+        for begin, einde in klemtoon_ranges
+        if begin < einde and begin < len(tekst) and einde > 0
+    )
+    open_tag = "<emphasis level='strong'>"
+    close_tag = "</emphasis>"
+    max_bytes = 4096
+    chunks: list[bytes] = []
+    delen: list[str] = []
+    aantal_bytes = 0
+    nadruk_actief = False
+    range_index = 0
+
+    def voeg_chunk_toe() -> None:
+        nonlocal delen, aantal_bytes, nadruk_actief
+        if nadruk_actief:
+            delen.append(close_tag)
+        if delen:
+            chunks.append("".join(delen).encode("utf-8"))
+        delen = []
+        aantal_bytes = 0
+        nadruk_actief = False
+
+    for index, teken in enumerate(tekst):
+        while range_index < len(ranges) and index >= ranges[range_index][1]:
+            range_index += 1
+        gemarkeerd = (
+            range_index < len(ranges)
+            and ranges[range_index][0] <= index < ranges[range_index][1]
+        )
+        wijziging = (
+            (close_tag if nadruk_actief else open_tag)
+            if nadruk_actief != gemarkeerd
+            else ""
+        )
+        escaped_teken = escape(teken)
+        extra_bytes = len((wijziging + escaped_teken).encode("utf-8"))
+        if gemarkeerd:
+            extra_bytes += len(close_tag.encode("utf-8"))
+        if delen and aantal_bytes + extra_bytes > max_bytes:
+            voeg_chunk_toe()
+            wijziging = open_tag if gemarkeerd else ""
+            extra_bytes = len((wijziging + escaped_teken).encode("utf-8"))
+            if gemarkeerd:
+                extra_bytes += len(close_tag.encode("utf-8"))
+
+        delen.append(wijziging)
+        delen.append(escaped_teken)
+        aantal_bytes += len((wijziging + escaped_teken).encode("utf-8"))
+        nadruk_actief = gemarkeerd
+
+    voeg_chunk_toe()
+    return chunks
+
+
 async def start_app() -> None:
     root = tk.Tk()
     root.title("Tekst naar spraak")
@@ -163,6 +228,19 @@ async def start_app() -> None:
     tekstvak = tk.Text(dialoog, wrap="word", font=("Segoe UI", 10))
     tekstvak.insert("1.0", TEKST.strip())
     tekstvak.pack(fill="both", expand=True)
+    tekstvak.tag_configure("klemtoon", font=("Segoe UI", 10, "bold"))
+
+    def wissel_klemtoon() -> None:
+        selectie = tekstvak.tag_ranges("sel")
+        if len(selectie) != 2:
+            status_label.config(text="Selecteer eerst tekst voor de klemtoon.")
+            return
+        begin, einde = selectie
+        if tekstvak.tag_nextrange("klemtoon", begin, einde):
+            tekstvak.tag_remove("klemtoon", begin, einde)
+        else:
+            tekstvak.tag_add("klemtoon", begin, einde)
+        status_label.config(text="Klemtoonmarkering bijgewerkt.")
 
     status_label = tk.Label(bediening, anchor="w")
     status_label.pack(fill="x", pady=(6, 0))
@@ -176,6 +254,7 @@ async def start_app() -> None:
         rate: str,
         pitch: str,
         volume: str,
+        klemtoon_ranges: tuple[tuple[int, int], ...],
     ) -> None:
         try:
             communicate = edge_tts.Communicate(
@@ -185,6 +264,7 @@ async def start_app() -> None:
                 pitch=pitch,
                 volume=volume,
             )
+            communicate.texts = maak_ssml_chunks(tekst, klemtoon_ranges)
             await communicate.save(str(uitvoer))
         except Exception as error:
             print(f"Opslaan mislukt: {error}")
@@ -219,7 +299,9 @@ async def start_app() -> None:
 
     def maken() -> None:
         nonlocal opslaan_taak
-        tekst = tekstvak.get("1.0", "end-1c").strip()
+        volledige_tekst = tekstvak.get("1.0", "end-1c")
+        voorloop_witruimte = len(volledige_tekst) - len(volledige_tekst.lstrip())
+        tekst = volledige_tekst.strip()
         pad = pad_invoer.get().strip()
         if not tekst:
             messagebox.showerror("Geen tekst", "Voer eerst tekst in.", parent=root)
@@ -227,6 +309,16 @@ async def start_app() -> None:
         if not pad:
             messagebox.showerror("Geen bestandsnaam", "Voer een bestandspad in.", parent=root)
             return
+        klemtoon_ranges = tuple(
+            (
+                tekstvak.count("1.0", begin, "chars")[0] - voorloop_witruimte,
+                tekstvak.count("1.0", einde, "chars")[0] - voorloop_witruimte,
+            )
+            for begin, einde in zip(
+                tekstvak.tag_ranges("klemtoon")[::2],
+                tekstvak.tag_ranges("klemtoon")[1::2],
+            )
+        )
         omzet_knop.config(state="disabled")
         status_label.config(text="Bezig met omzetten...")
         opslaan_taak = asyncio.create_task(
@@ -237,6 +329,7 @@ async def start_app() -> None:
                 f"{rate_var.get():+d}%",
                 f"{pitch_var.get():+d}Hz",
                 f"{volume_var.get():+d}%",
+                klemtoon_ranges,
             )
         )
 
@@ -281,6 +374,10 @@ async def start_app() -> None:
         )
 
     tk.Button(knoppen, text="Schrijftips", command=toon_schrijftips).pack(
+        side="left",
+        padx=(0, 8),
+    )
+    tk.Button(knoppen, text="Klemtoon aan/uit", command=wissel_klemtoon).pack(
         side="left",
         padx=(0, 8),
     )
