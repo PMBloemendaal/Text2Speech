@@ -2,6 +2,7 @@
 #edge-tts --list-voices | findstr nl-NL
 
 import asyncio
+import os
 from pathlib import Path
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
@@ -191,8 +192,22 @@ async def start_app() -> None:
                 )
         else:
             print(f"Opgeslagen als: {uitvoer.resolve()}")
-            if venster_open:
-                status_label.config(text=f"Opgeslagen als: {uitvoer.resolve()}")
+            try:
+                os.startfile(str(uitvoer))
+            except OSError as error:
+                print(f"Afspelen mislukt: {error}")
+                if venster_open:
+                    status_label.config(text="Opgeslagen, maar afspelen is mislukt.")
+                    messagebox.showwarning(
+                        "Afspelen mislukt",
+                        f"Het MP3-bestand is opgeslagen, maar kon niet worden afgespeeld:\n{error}",
+                        parent=root,
+                    )
+            else:
+                if venster_open:
+                    status_label.config(
+                        text=f"Opgeslagen en geopend: {uitvoer.resolve()}"
+                    )
         finally:
             if venster_open:
                 omzet_knop.config(state="normal")
