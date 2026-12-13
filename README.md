@@ -6,11 +6,10 @@ Een kleine Windows-desktopapp waarmee je Nederlandse tekst omzet naar een MP3-be
 
 - Kies uit de stemmen Colette, Fenna en Maarten.
 - Pas spreeksnelheid, toonhoogte en volume aan.
-- Selecteer een woord of een deel ervan en klik op **Klemtoon aan/uit** om nadruk toe te passen.
 - Speel de MP3 in de app af, pauzeer of stop deze.
 - Kies het uitvoerpad en sla de MP3 op.
 
-De klemtoonselectie wordt als SSML-emphasis naar de spraakservice gestuurd. De uitspraak van nadruk kan per stem verschillen.
+`edge-tts` ondersteunt geen aangepaste SSML. Daarom kan de app geen nadruk op een geselecteerd woord toepassen.
 
 De schuifregelaars hebben de volgende bereiken: snelheid `-50%` tot `+50%`, toonhoogte `-10 Hz` tot `+10 Hz` en volume `-20%` tot `+20%`.
 
@@ -37,10 +36,9 @@ py -m venv .venv
 
 1. Voer tekst in of pas de voorbeeldtekst aan.
 2. Selecteer desgewenst een stem en stel snelheid, toonhoogte en volume in.
-3. Voor nadruk selecteer je de gewenste tekst — ook een deel van een woord — en klik je op **Klemtoon aan/uit**. De markering wordt vet weergegeven. Selecteer de tekst opnieuw en klik nogmaals om de markering te verwijderen.
-4. Pas indien nodig het bestandspad aan.
-5. Klik op **Omzetten naar MP3**. Na een geslaagde omzetting wordt het bestand opgeslagen en automatisch intern afgespeeld.
-6. Gebruik **Pauze**, **Stop** en **Afspelen** om het afspelen te bedienen. Na stoppen begint **Afspelen** opnieuw vanaf het begin.
+3. Pas indien nodig het bestandspad aan.
+4. Klik op **Omzetten naar MP3**. Na een geslaagde omzetting wordt het bestand opgeslagen en automatisch intern afgespeeld.
+5. Gebruik **Pauze**, **Stop** en **Afspelen** om het afspelen te bedienen. Na stoppen begint **Afspelen** opnieuw vanaf het begin.
 
 Tijdens het omzetten zijn de afspeelknoppen uitgeschakeld. Tijdens afspelen of pauzeren is omzetten uitgeschakeld; stop de audio eerst.
 
