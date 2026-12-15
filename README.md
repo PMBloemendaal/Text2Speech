@@ -44,6 +44,33 @@ py -m venv .venv
 
 Tijdens het omzetten zijn de afspeelknoppen uitgeschakeld. Tijdens afspelen of pauzeren is omzetten uitgeschakeld; stop de audio eerst.
 
+## Uitspraak aanpassen met gTTS
+
+De app gebruikt standaard de ingebouwde tekstvoorbewerkingen van gTTS. Je kunt in de code extra voorbewerkingen toevoegen om bijvoorbeeld een afkorting anders te laten uitspreken. Deze aanpassing is niet beschikbaar in het formulier.
+
+Voeg in [`spreek.py`](./spreek.py), bij het aanmaken van `gTTS`, bijvoorbeeld een functie toe die tekst aanneemt en aangepaste tekst teruggeeft:
+
+```python
+from gtts.tokenizer import pre_processors
+
+def uitspraak(tekst: str) -> str:
+    return tekst.replace("LUMC", "el uu em see")
+
+generator = gTTS(
+    text=tekst,
+    lang="nl",
+    pre_processor_funcs=[
+        pre_processors.tone_marks,
+        pre_processors.end_of_line,
+        pre_processors.abbreviations,
+        uitspraak,
+        pre_processors.word_sub,
+    ],
+)
+```
+
+Zodra je `pre_processor_funcs` zelf instelt, vervangt jouw lijst de standaardlijst. Neem daarom de standaardverwerkers op als je die wilt behouden. Voorbewerkingen kunnen de tekst en uitspraak veranderen, maar niet de stem, toonhoogte of het volume.
+
 ## Windows-executable bouwen
 
 Installeer PyInstaller in de virtuele omgeving en bouw met het meegeleverde spec-bestand:
