@@ -1,15 +1,16 @@
 # Tekst naar spraak
 
-Een kleine Windows-desktopapp waarmee je Nederlandse tekst omzet naar een MP3-bestand. De app gebruikt `edge-tts` voor spraaksynthese en speelt de gemaakte MP3 intern af.
+Een kleine Windows-desktopapp waarmee je Nederlandse tekst omzet naar een MP3-bestand. Je kunt `edge-tts` of `gTTS` kiezen voor spraaksynthese. De app speelt de gemaakte MP3 intern af.
 
 ## Functies
 
-- Kies uit de stemmen Colette, Fenna en Maarten.
+- Kies tussen `edge-tts` en `gTTS`.
+- Kies bij `edge-tts` uit de stemmen Colette, Fenna en Maarten. Bij `gTTS` is de stemkeuze uitgeschakeld.
 - Pas spreeksnelheid, toonhoogte en volume aan.
 - Speel de MP3 in de app af, pauzeer of stop deze.
 - Kies het uitvoerpad en sla de MP3 op.
 
-`edge-tts` ondersteunt geen aangepaste SSML. Daarom kan de app geen nadruk op een geselecteerd woord toepassen.
+Spreeksnelheid, toonhoogte en volume worden alleen door `edge-tts` toegepast. De schuifregelaars blijven bij `gTTS` actief, maar hebben daar geen effect. `edge-tts` ondersteunt geen aangepaste SSML; daarom kan de app geen nadruk op een geselecteerd woord toepassen.
 
 De schuifregelaars hebben de volgende bereiken: snelheid `-50%` tot `+50%`, toonhoogte `-10 Hz` tot `+10 Hz` en volume `-20%` tot `+20%`.
 
@@ -17,10 +18,10 @@ De schuifregelaars hebben de volgende bereiken: snelheid `-50%` tot `+50%`, toon
 
 - Windows
 - Python 3.10 of hoger
-- Een internetverbinding voor `edge-tts`
+- Een internetverbinding voor `edge-tts` of `gTTS`
 - Een beschikbaar audio-uitvoerapparaat voor intern afspelen
 
-De tekst wordt naar de online spraakservice van `edge-tts` gestuurd om audio te genereren.
+De tekst wordt naar de online spraakservice van de geselecteerde engine gestuurd om audio te genereren.
 
 ## Installeren en starten
 
@@ -35,10 +36,11 @@ py -m venv .venv
 ## Gebruiken
 
 1. Voer tekst in of pas de voorbeeldtekst aan.
-2. Selecteer desgewenst een stem en stel snelheid, toonhoogte en volume in.
-3. Pas indien nodig het bestandspad aan.
-4. Klik op **Omzetten naar MP3**. Na een geslaagde omzetting wordt het bestand opgeslagen en automatisch intern afgespeeld.
-5. Gebruik **Pauze**, **Stop** en **Afspelen** om het afspelen te bedienen. Na stoppen begint **Afspelen** opnieuw vanaf het begin.
+2. Selecteer `edge-tts` of `gTTS`. Bij `edge-tts` kun je ook een stem kiezen.
+3. Stel desgewenst snelheid, toonhoogte en volume in; deze instellingen gelden alleen voor `edge-tts`.
+4. Pas indien nodig het bestandspad aan.
+5. Klik op **Omzetten naar MP3**. Na een geslaagde omzetting wordt het bestand opgeslagen en automatisch intern afgespeeld.
+6. Gebruik **Pauze**, **Stop** en **Afspelen** om het afspelen te bedienen. Na stoppen begint **Afspelen** opnieuw vanaf het begin.
 
 Tijdens het omzetten zijn de afspeelknoppen uitgeschakeld. Tijdens afspelen of pauzeren is omzetten uitgeschakeld; stop de audio eerst.
 

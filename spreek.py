@@ -6,6 +6,7 @@ from pathlib import Path
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 import edge_tts
+from gtts import gTTS
 import pygame
 
 TEKST = """
@@ -122,6 +123,33 @@ class Mp3Speler:
         pygame.mixer.quit()
 
 
+async def maak_spraakbestand(
+    tekst: str,
+    uitvoer: Path,
+    engine: str,
+    stem: str,
+    rate: str,
+    pitch: str,
+    volume: str,
+) -> None:
+    if engine == "edge-tts":
+        communicate = edge_tts.Communicate(
+            text=tekst,
+            voice=stem,
+            rate=rate,
+            pitch=pitch,
+            volume=volume,
+            max_retries=4,
+            retry_delay=1.0,
+        )
+        await communicate.save(str(uitvoer))
+    elif engine == "gTTS":
+        generator = gTTS(text=tekst, lang="nl")
+        await asyncio.to_thread(generator.save, str(uitvoer))
+    else:
+        raise ValueError(f"Onbekende spraakengine: {engine}")
+
+
 async def start_app() -> None:
     root = tk.Tk()
     root.title("Tekst naar spraak")
@@ -140,11 +168,23 @@ async def start_app() -> None:
     bediening = tk.Frame(dialoog)
     bediening.pack(side="bottom", fill="x", pady=(10, 0))
 
+    engine_rij = tk.Frame(bediening)
+    engine_rij.pack(fill="x", pady=(0, 4))
+    tk.Label(engine_rij, text="Engine:", width=8, anchor="w").pack(side="left")
+    engine_var = tk.StringVar(value="edge-tts")
+    engine_keuze = ttk.Combobox(
+        engine_rij,
+        textvariable=engine_var,
+        values=("edge-tts", "gTTS"),
+        state="readonly",
+    )
+    engine_keuze.pack(side="left", fill="x", expand=True)
+
     stem_rij = tk.Frame(bediening)
     stem_rij.pack(fill="x", pady=(0, 4))
     tk.Label(stem_rij, text="Stem:", width=8, anchor="w").pack(side="left")
     stem_var = tk.StringVar(value=STEM)
-    ttk.Combobox(
+    stem_keuze = ttk.Combobox(
         stem_rij,
         textvariable=stem_var,
         values=(
@@ -153,7 +193,21 @@ async def start_app() -> None:
             "nl-NL-MaartenNeural",
         ),
         state="readonly",
-    ).pack(side="left", fill="x", expand=True)
+    )
+    stem_keuze.pack(side="left", fill="x", expand=True)
+
+    def werk_stemkeuze_bij(event: tk.Event) -> None:
+        if event.widget is engine_keuze:
+            stem_keuze.configure(
+                state="readonly" if engine_var.get() == "edge-tts" else "disabled"
+            )
+
+    engine_keuze.bind("<<ComboboxSelected>>", werk_stemkeuze_bij)
+    tk.Label(
+        bediening,
+        text="Rate, Pitch en Volume worden alleen door edge-tts toegepast.",
+        anchor="w",
+    ).pack(fill="x", pady=(0, 4))
 
     def maak_regelaar(
         label: str,
@@ -331,6 +385,7 @@ async def start_app() -> None:
     async def sla_op(
         tekst: str,
         uitvoer: Path,
+        engine: str,
         stem: str,
         rate: str,
         pitch: str,
@@ -340,16 +395,15 @@ async def start_app() -> None:
         try:
             if speler is not None:
                 speler.ontlaad()
-            communicate = edge_tts.Communicate(
-                text=tekst,
-                voice=stem,
-                rate=rate,
-                pitch=pitch,
-                volume=volume,
-                max_retries=4,
-                retry_delay=1.0,
+            await maak_spraakbestand(
+                tekst,
+                uitvoer,
+                engine,
+                stem,
+                rate,
+                pitch,
+                volume,
             )
-            await communicate.save(str(uitvoer))
         except Exception as error:
             print(f"Omzetten mislukt: {error}")
             if venster_open:
@@ -408,6 +462,7 @@ async def start_app() -> None:
             sla_op(
                 tekst,
                 Path(pad),
+                engine_var.get(),
                 stem_var.get(),
                 f"{rate_var.get():+d}%",
                 f"{pitch_var.get():+d}Hz",
